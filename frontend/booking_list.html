@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking List - CreActive Visual Co.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .gold-accent {
+            color: #D4AF37;
+        }
+        .gold-bg {
+            background-color: #D4AF37;
+        }
+        .gold-border {
+            border-color: #D4AF37;
+        }
+        .status-pending {
+            background-color: #FEF3C7;
+            color: #92400E;
+        }
+        .status-confirmed {
+            background-color: #D1FAE5;
+            color: #065F46;
+        }
+        .status-cancelled {
+            background-color: #FEE2E2;
+            color: #92400E;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-black text-white py-4 px-6 fixed w-full z-50 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold">
+                <span class="gold-accent">CreActive</span> Visual Co.
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="hover:text-gray-300 transition">Home</a>
+                <a href="index.html#services" class="hover:text-gray-300 transition">Services</a>
+                <a href="index.html#booking" class="hover:text-gray-300 transition">Booking</a>
+                <a href="index.html#contact" class="hover:text-gray-300 transition">Contact</a>
+                <a href="booking_list.html" class="gold-accent font-semibold hover:text-yellow-500 transition">My Bookings</a>
+                <a href="login.html" class="hover:text-gray-300 transition">Logout</a>
+            </div>
+            <button class="md:hidden focus:outline-none" id="mobile-menu-button">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-black py-2 px-4" id="mobile-menu">
+            <a href="index.html" class="block py-2 hover:text-gray-300 transition">Home</a>
+            <a href="index.html#services" class="block py-2 hover:text-gray-300 transition">Services</a>
+            <a href="index.html#booking" class="block py-2 hover:text-gray-300 transition">Booking</a>
+            <a href="index.html#contact" class="block py-2 hover:text-gray-300 transition">Contact</a>
+            <a href="booking_list.html" class="block py-2 gold-accent font-semibold hover:text-yellow-500 transition">My Bookings</a>
+            <a href="login.html" class="block py-2 hover:text-gray-300 transition">Logout</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="pt-24 pb-12 px-6">
+        <div class="container mx-auto">
+            <div class="flex justify-between items-center mb-8" data-aos="fade-up">
+                <div>
+                    <h1 class="text-3xl font-bold">My <span class="gold-accent">Bookings</span></h1>
+                    <p class="text-gray-600">View and manage your upcoming photography sessions</p>
+                </div>
+                <a href="index.html#booking" class="gold-bg text-black font-semibold py-2 px-6 rounded-full hover:bg-yellow-600 transition inline-block">
+                    New Booking
+                </a>
+            </div>
+
+            <!-- Booking List -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden" data-aos="fade-up">
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Booking ID</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Service</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Date</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Location</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Additional Notes</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Status</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200">
+                            <!-- Booking 1 -->
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="font-medium">#CRV2023-0425</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="text-sm">Wedding Photography</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="text-sm">June 15, 2023</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="text-sm">Grand Hotel, Cityville</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="text-sm font-bold gold-accent">$1,800</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <span class="px-2 py-1 text-xs font-semibold rounded-full status-confirmed">
+                                        Confirmed
+                                    </span>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+                                    <a href="booking_confirmation.html?booking=CRV2023-0425" class="text-blue-600 hover:text-blue-900 mr-3">View</a>
+                                    <a href="#" class="text-red-600 hover:text-red-900">Cancel</a>
+                                </td>
+                            </tr>
+                            
+                            <!-- Booking 2 -->
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="font-medium">#CRV2023-0389</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="text-sm">Corporate Videography</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="text-sm">July 22, 2023</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="text-sm">Tech Park, Downtown</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="text-sm font-bold gold-accent">$2,500</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <span class="px-2 py-1 text-xs font-semibold rounded-full status-pending">
+                                        Pending
+                                    </span>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+                                    <a href="booking_confirmation.html?booking=CRV2023-0389" class="text-blue-600 hover:text-blue-900 mr-3">View</a>
+                                    <a href="#" class="text-red-600 hover:text-red-900">Cancel</a>
+                                </td>
+                            </tr>
+                            
+                            <!-- Booking 3 -->
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="font-medium">#CRV2023-0312</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="text-sm">Prewedding Photography</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="text-sm">May 5, 2023</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="text-sm">Sunset Beach</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="text-sm font-bold gold-accent">$1,200</div>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <span class="px-2 py-1 text-xs font-semibold rounded-full status-cancelled">
+                                        Cancelled
+                                    </span>
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+                                    <a href="booking_confirmation.html?booking=CRV2023-0312" class="text-blue-600 hover:text-blue-900 mr-3">View</a>
+                                    <a href="#" class="text-gray-400 cursor-not-allowed">Cancel</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    // Mobile menu toggle
+    document.getElementById('mobile-menu-button').addEventListener('click', function() {
+        const menu = document.getElementById('mobile-menu');
+        menu.classList.toggle('hidden');
+    });
+
+    // Fungsi untuk load bookings dari backend
+    async function loadBookings() {
+        const token = localStorage.getItem('token');
+        if (!token) {
+            alert("Silakan login dulu!");
+            window.location.href = 'login.html';
+            return;
+        }
+
+        try {
+            const res = await fetch('http://localhost:5000/api/bookings', {
+                headers: { 'Authorization': token }
+            });
+
+            const bookings = await res.json();
+            if (res.ok) {
+                const tbody = document.querySelector("tbody");
+                tbody.innerHTML = ""; // kosongkan isi awal
+
+                bookings.forEach(b => {
+                    tbody.innerHTML += `
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 whitespace-nowrap font-medium">#BK${b.id}</td>
+                            <td class="px-6 py-4 whitespace-nowrap">${b.service}</td>
+                            <td class="px-6 py-4 whitespace-nowrap">${b.date}</td>
+                            <td class="px-6 py-4 whitespace-nowrap">${b.location}</td>
+                            <td class="px-6 py-4 whitespace-nowrap">${b.notes || '-'}</td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span class="px-2 py-1 text-xs font-semibold rounded-full ${b.status === 'Confirmed' ? 'status-confirmed' : (b.status === 'Cancelled' ? 'status-cancelled' : 'status-pending')}">
+                                    ${b.status}
+                                </span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+                                <a href="booking_confirmation.html?booking=${b.id}" class="text-blue-600 hover:text-blue-900 mr-3">View</a>
+                                <a href="#" class="text-red-600 hover:text-red-900 mr-3" onclick="cancelBooking(${b.id})">Cancel</a>
+                                <a href="#" class="text-red-600 hover:text-red-900" onclick="deleteBooking(${b.id})">Delete</a>
+                            </td>
+                        </tr>
+                    `;
+                });
+            } else {
+                alert("Gagal ambil data booking: " + bookings.error);
+            }
+        } catch (err) {
+            console.error(err);
+            alert("Terjadi kesalahan saat menghubungi server.");
+        }
+    }
+
+    // Fungsi untuk cancel booking
+    async function cancelBooking(id) {
+        const token = localStorage.getItem('token');
+        if (!token) return;
+
+        if (!confirm("Yakin ingin membatalkan booking ini?")) return;
+
+        try {
+            const res = await fetch(`http://localhost:5000/api/bookings/${id}/cancel`, {
+                method: "PUT",
+                headers: { 'Authorization': token }
+            });
+
+            const data = await res.json();
+            if (res.ok) {
+                alert("Booking berhasil dibatalkan");
+                loadBookings(); // refresh daftar
+            } else {
+                alert("Gagal batal booking: " + data.error);
+            }
+        } catch (err) {
+            console.error(err);
+            alert("Error cancel booking");
+        }
+    }
+
+    async function deleteBooking(id) {
+        const token = localStorage.getItem('token');
+        if (!token) return;
+
+        if (!confirm("Yakin ingin menghapus booking ini?")) return;
+
+        try {
+            const res = await fetch(`http://localhost:5000/api/bookings/${id}`, {
+                method: "DELETE",
+                headers: { 'Authorization': token }
+            });
+
+            const data = await res.json();
+            if (res.ok) {
+                alert(data.message);
+                loadBookings(); // refresh list
+            } else {
+                alert("Gagal hapus booking: " + data.error);
+            }
+        } catch (err) {
+            console.error(err);
+            alert("Error hapus booking");
+        }
+    }
+
+    // Initialize AOS and Feather Icons
+    document.addEventListener('DOMContentLoaded', function() {
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+
+        loadBookings(); // ambil data saat halaman load
+    });
+</script>
+</body>
+</html>

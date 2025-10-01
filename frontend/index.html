@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreActive Visual Co. - Professional Photography & Videography</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .gold-accent {
+            color: #D4AF37;
+        }
+        .gold-bg {
+            background-color: #D4AF37;
+        }
+        .gold-border {
+            border-color: #D4AF37;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 100%);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Navigation -->
+    <nav class="bg-black text-white py-4 px-6 fixed w-full z-50 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold">
+                <span class="gold-accent">CreActive</span> Visual Co.
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#" class="hover:text-gray-300 transition">Home</a>
+                <a href="#services" class="hover:text-gray-300 transition">Services</a>
+                <a href="#booking" class="hover:text-gray-300 transition">Booking</a>
+                <a href="#contact" class="hover:text-gray-300 transition">Contact</a>
+                <a href="booking_list.html" class="hover:text-gray-300 transition">My Bookings</a>
+                <a href="login.html" class="hover:text-gray-300 transition">Login</a>
+</div>
+            <button class="md:hidden focus:outline-none" id="mobile-menu-button">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-black py-2 px-4" id="mobile-menu">
+            <a href="#" class="block py-2 hover:text-gray-300 transition">Home</a>
+            <a href="#services" class="block py-2 hover:text-gray-300 transition">Services</a>
+            <a href="#booking" class="block py-2 hover:text-gray-300 transition">Booking</a>
+            <a href="#contact" class="block py-2 hover:text-gray-300 transition">Contact</a>
+                <a href="booking_list.html" class="block py-2 hover:text-gray-300 transition">My Bookings</a>
+                <a href="login.html" class="block py-2 hover:text-gray-300 transition">Login</a>
+</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('http://static.photos/black/1200x630/1');">
+        <div class="hero-gradient absolute inset-0"></div>
+        <div class="container mx-auto px-6 z-10 text-center" data-aos="fade-up">
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-4">
+                Capture Every Moment with <span class="gold-accent">CreActive</span> Visual Co.
+            </h1>
+            <p class="text-xl text-gray-200 mb-8 max-w-2xl mx-auto">
+                Professional photography and videography services to immortalize your precious moments with artistic excellence.
+            </p>
+            <a href="#booking" class="gold-bg text-black font-semibold py-3 px-8 rounded-full hover:bg-yellow-600 transition inline-block">
+                Book Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold mb-4">Our <span class="gold-accent">Services</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    We offer a range of professional photography and videography services tailored to your needs.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="100">
+                    <div class="gold-bg text-black w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i data-feather="heart"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-center">Wedding Photography</h3>
+                    <p class="text-gray-600 text-center">
+                        Capture the magic of your special day with our professional wedding photography services.
+                    </p>
+                    <p class="text-center mt-4 font-bold gold-accent">Starting from Rp 1jt - Rp 3jt</p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="200">
+                    <div class="gold-bg text-black w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i data-feather="users"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-center">Event Photography</h3>
+                    <p class="text-gray-600 text-center">
+                        Professional coverage for corporate events, parties, and special occasions.
+                    </p>
+                    <p class="text-center mt-4 font-bold gold-accent">Starting from Rp 500rb - Rp 1jt</p>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="300">
+                    <div class="gold-bg text-black w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i data-feather="briefcase"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-center">Corporate Videography</h3>
+                    <p class="text-gray-600 text-center">
+                        High-quality video production for corporate presentations and marketing.
+                    </p>
+                    <p class="text-center mt-4 font-bold gold-accent">Starting from Rp 1jt - Rp 1,5jt</p>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="400">
+                    <div class="gold-bg text-black w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i data-feather="film"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-center">Video Clip Production</h3>
+                    <p class="text-gray-600 text-center">
+                        Creative music video and short film production with professional equipment.
+                    </p>
+                    <p class="text-center mt-4 font-bold gold-accent">Starting from Rp 250rb - Rp 800rb</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-20 bg-black text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold mb-4">Book Our <span class="gold-accent">Services</span></h2>
+                <p class="text-gray-300 max-w-2xl mx-auto">
+                    Fill out the form below to book our professional photography or videography services.
+                </p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto bg-gray-900 rounded-lg p-8 shadow-lg" data-aos="fade-up">
+                <form id="bookingForm">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block mb-2 text-gray-300">Full Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 rounded bg-gray-800 border border-gray-700 focus:border-gold-500 focus:outline-none" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-2 text-gray-300">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 rounded bg-gray-800 border border-gray-700 focus:border-gold-500 focus:outline-none" required>
+                        </div>
+                        <div>
+                            <label for="phone" class="block mb-2 text-gray-300">Phone Number</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-2 rounded bg-gray-800 border border-gray-700 focus:border-gold-500 focus:outline-none" required>
+                        </div>
+                        <div>
+                            <label for="service" class="block mb-2 text-gray-300">Service Type</label>
+                            <select id="service" class="w-full px-4 py-2 rounded bg-gray-800 border border-gray-700 focus:border-gold-500 focus:outline-none" required>
+                                <option value="">Select a service</option>
+                                <option value="wedding">Wedding Photography</option>
+                                <option value="event">Event Photography</option>
+                                <option value="corporate">Corporate Videography</option>
+                                <option value="video-clip">Video Clip Production</option>
+                                <option value="prewedding">Prewedding Photography</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="date" class="block mb-2 text-gray-300">Event Date</label>
+                            <input type="date" id="date" class="w-full px-4 py-2 rounded bg-gray-800 border border-gray-700 focus:border-gold-500 focus:outline-none" required>
+                        </div>
+                        <div>
+                            <label for="location" class="block mb-2 text-gray-300">Event Location</label>
+                            <input type="text" id="location" class="w-full px-4 py-2 rounded bg-gray-800 border border-gray-700 focus:border-gold-500 focus:outline-none" required>
+                        </div>
+                    </div>
+                    <div class="mt-6">
+                        <label for="notes" class="block mb-2 text-gray-300">Additional Notes</label>
+                        <textarea id="notes" rows="4" class="w-full px-4 py-2 rounded bg-gray-800 border border-gray-700 focus:border-gold-500 focus:outline-none"></textarea>
+                    </div>
+                    <div class="mt-8">
+                        <div class="bg-gray-800 p-4 rounded-lg mb-6">
+                            <h4 class="text-lg font-semibold gold-accent mb-2">Estimated Price</h4>
+                            <p id="priceEstimate" class="text-2xl font-bold">Select a service to see price</p>
+                        </div>
+                        <button type="submit" class="gold-bg text-black font-semibold py-3 px-8 rounded-full hover:bg-yellow-600 transition w-full">
+                            Confirm Booking
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold mb-4">Our <span class="gold-accent">Portfolio</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Explore our collection of professional photography and videography work.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="overflow-hidden rounded-lg shadow-lg" data-aos="zoom-in">
+                    <img src="http://static.photos/wedding/640x360/1" alt="Wedding Photography" class="w-full h-64 object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="http://static.photos/event/640x360/1" alt="Event Photography" class="w-full h-64 object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="http://static.photos/corporate/640x360/1" alt="Corporate Videography" class="w-full h-64 object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="http://static.photos/music/640x360/1" alt="Video Clip Production" class="w-full h-64 object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="http://static.photos/couple/640x360/1" alt="Prewedding Photography" class="w-full h-64 object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="http://static.photos/outdoor/640x360/1" alt="Outdoor Photography" class="w-full h-64 object-cover hover:scale-105 transition duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold mb-4">Client <span class="gold-accent">Testimonials</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    What our clients say about our photography and videography services.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <div class="gold-accent text-4xl mr-2">"</div>
+                        <div class="flex-1">
+                            <p class="text-gray-600">
+                                CreActive Visual Co. captured our wedding day perfectly. The photos are stunning and truly reflect the emotions of the day.
+                            </p>
+                            <div class="mt-4 flex items-center">
+                                <img src="http://static.photos/people/200x200/1" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                                <div>
+                                    <h4 class="font-semibold">Anindya Aulia</h4>
+                                    <p class="text-sm text-gray-500">Video-Clip Client</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <div class="gold-accent text-4xl mr-2">"</div>
+                        <div class="flex-1">
+                            <p class="text-gray-600">
+                                The corporate video they produced for our company exceeded all expectations. Professional, creative, and delivered on time.
+                            </p>
+                            <div class="mt-4 flex items-center">
+                                <img src="http://static.photos/people/200x200/2" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                                <div>
+                                    <h4 class="font-semibold">Bintang Akmal</h4>
+                                    <p class="text-sm text-gray-500">Event Client</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center mb-4">
+                        <div class="gold-accent text-4xl mr-2">"</div>
+                        <div class="flex-1">
+                            <p class="text-gray-600">
+                                Our music video looks amazing! The team understood our vision and brought it to life with incredible creativity.
+                            </p>
+                            <div class="mt-4 flex items-center">
+                                <img src="http://static.photos/people/200x200/3" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                                <div>
+                                    <h4 class="font-semibold">Thusan Hamidi</h4>
+                                    <p class="text-sm text-gray-500">Event Client</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-black text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold mb-4">Contact <span class="gold-accent">Us</span></h2>
+                <p class="text-gray-300 max-w-2xl mx-auto">
+                    Get in touch with our team for inquiries or to discuss your photography/videography needs.
+                </p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <h3 class="text-xl font-semibold mb-6 gold-accent">Contact Information</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="gold-bg text-black p-2 rounded-full mr-4">
+                                <i data-feather="map-pin"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Address</h4>
+                                <p class="text-gray-300">Jl. Atletik Perum Mutiara Tasikmadu Kav. U/3, Kota Malang</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="gold-bg text-black p-2 rounded-full mr-4">
+                                <i data-feather="phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Phone</h4>
+                                <p class="text-gray-300">+62 838-3010-5452</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="gold-bg text-black p-2 rounded-full mr-4">
+                                <i data-feather="mail"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Email</h4>
+                                <p class="text-gray-300">visualcocreactivemlg@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-xl font-semibold mt-10 mb-6 gold-accent">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="gold-bg text-black p-2 rounded-full hover:bg-yellow-600 transition">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="https://www.instagram.com/creactivevisualco._/" class="gold-bg text-black p-2 rounded-full hover:bg-yellow-600 transition">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="#" class="gold-bg text-black p-2 rounded-full hover:bg-yellow-600 transition">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="#" class="gold-bg text-black p-2 rounded-full hover:bg-yellow-600 transition">
+                            <i data-feather="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <h3 class="text-xl font-semibold mb-6 gold-accent">Send Us a Message</h3>
+                    <form>
+                        <div class="mb-4">
+                            <label for="contactName" class="block mb-2 text-gray-300">Your Name</label>
+                            <input type="text" id="contactName" class="w-full px-4 py-2 rounded bg-gray-800 border border-gray-700 focus:border-gold-500 focus:outline-none" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="contactEmail" class="block mb-2 text-gray-300">Your Email</label>
+                            <input type="email" id="contactEmail" class="w-full px-4 py-2 rounded bg-gray-800 border border-gray-700 focus:border-gold-500 focus:outline-none" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="contactSubject" class="block mb-2 text-gray-300">Subject</label>
+                            <input type="text" id="contactSubject" class="w-full px-4 py-2 rounded bg-gray-800 border border-gray-700 focus:border-gold-500 focus:outline-none" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="contactMessage" class="block mb-2 text-gray-300">Message</label>
+                            <textarea id="contactMessage" rows="4" class="w-full px-4 py-2 rounded bg-gray-800 border border-gray-700 focus:border-gold-500 focus:outline-none" required></textarea>
+                        </div>
+                        <button type="submit" class="gold-bg text-black font-semibold py-3 px-8 rounded-full hover:bg-yellow-600 transition">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 gold-accent">CreActive Visual Co.</h3>
+                    <p class="mb-4">
+                        Professional photography and videography services to capture your most precious moments.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="https://www.instagram.com/creactivevisualco._/" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 gold-accent">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white transition">Home</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Services</a></li>
+                        <li><a href="#booking" class="hover:text-white transition">Booking</a></li>
+                        <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+                        <li><a href="booking_list.html" class="hover:text-white transition">My Bookings</a></li>
+                        <li><a href="login.html" class="hover:text-white transition">Login</a></li>
+</ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 gold-accent">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white transition">Wedding Photography</a></li>
+                        <li><a href="#" class="hover:text-white transition">Event Photography</a></li>
+                        <li><a href="#" class="hover:text-white transition">Corporate Videography</a></li>
+                        <li><a href="#" class="hover:text-white transition">Video Clip Production</a></li>
+                        <li><a href="#" class="hover:text-white transition">Prewedding Photography</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 gold-accent">Newsletter</h4>
+                    <p class="mb-4">
+                        Subscribe to our newsletter for updates and special offers.
+                    </p>
+                    <form class="flex">
+                        <input type="email" placeholder="Your email" class="px-4 py-2 rounded-l bg-gray-800 border border-gray-700 focus:border-gold-500 focus:outline-none w-full">
+                        <button type="submit" class="gold-bg text-black px-4 py-2 rounded-r hover:bg-yellow-600 transition">
+                            <i data-feather="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p>&copy; 2023 CreActive Visual Co. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    // Mobile menu toggle
+    document.getElementById('mobile-menu-button').addEventListener('click', function() {
+        const menu = document.getElementById('mobile-menu');
+        menu.classList.toggle('hidden');
+    });
+
+    // Price estimation based on service selection
+    document.getElementById('service').addEventListener('change', function() {
+        const service = this.value;
+        const priceElement = document.getElementById('priceEstimate');
+        
+        switch(service) {
+            case 'wedding':
+                priceElement.textContent = 'Rp 1jt - Rp 3jt';
+                break;
+            case 'event':
+                priceElement.textContent = 'Rp 500rb - Rp 1jt';
+                break;
+            case 'corporate':
+                priceElement.textContent = 'Rp 1jt - Rp 1,5jt';
+                break;
+            case 'video-clip':
+                priceElement.textContent = 'Rp 250rb - Rp 800rb';
+                break;
+            case 'prewedding':
+                priceElement.textContent = 'Rp 800rb - Rp 1,5jt';
+                break;
+            default:
+                priceElement.textContent = 'Select a service to see price';
+        }
+    });
+
+    // Form submission handler -> kirim ke backend
+    document.getElementById('bookingForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+
+    const token = localStorage.getItem('token');
+    if (!token) {
+        alert("Silakan login terlebih dahulu");
+        window.location.href = 'login.html';
+        return;
+    }
+
+    const bookingData = {
+    name: document.getElementById('name').value,
+    email: document.getElementById('email').value,
+    phone: document.getElementById('phone').value,
+    service: document.getElementById('service').value,
+    date: document.getElementById('date').value,
+    location: document.getElementById('location').value,
+    price: document.getElementById('priceEstimate').textContent || "-",
+    notes: document.getElementById('notes').value || "-"
+};
+
+
+    try {
+        const res = await fetch("http://localhost:5000/api/bookings", {
+            method: "POST",
+            headers: { 
+                "Content-Type": "application/json",
+                "Authorization": token
+            },
+            body: JSON.stringify(bookingData)
+        });
+
+        const data = await res.json();
+        if (res.ok) {
+            // redirect ke confirmation dengan id booking
+            window.location.href = `booking_confirmation.html?booking=${data.id}`;
+        } else {
+            alert("Booking gagal: " + data.error);
+        }
+    } catch (err) {
+        console.error(err);
+        alert("Terjadi kesalahan server");
+    }
+});
+
+    // Initialize AOS and Feather Icons
+    document.addEventListener('DOMContentLoaded', function() {
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmation - CreActive Visual Co.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        .gold-accent { color: #D4AF37; }
+        .gold-bg { background-color: #D4AF37; }
+        .confirmation-bg {
+            background-image: url('http://static.photos/black/1200x630/4');
+            background-size: cover;
+            background-position: center;
+        }
+        .confirmation-overlay { background: rgba(0, 0, 0, 0.8); }
+        .confirmation-card { border-top: 4px solid #D4AF37; }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+    <div class="absolute inset-0 confirmation-bg"></div>
+    <div class="absolute inset-0 confirmation-overlay"></div>
+    
+    <div class="relative w-full max-w-4xl mx-4 bg-white rounded-xl shadow-2xl overflow-hidden z-10">
+        <div class="confirmation-card">
+            <div class="p-8 md:p-12">
+                <div class="text-center mb-8">
+                    <div class="gold-bg text-white w-20 h-20 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i data-feather="check" class="w-10 h-10"></i>
+                    </div>
+                    <h1 class="text-3xl font-bold mb-2">Booking Berhasil!</h1>
+                    <p class="text-gray-600">Terima kasih telah memesan layanan kami. Berikut detail booking Anda:</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                    <!-- Informasi Booking -->
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <h3 class="text-lg font-semibold mb-4 gold-accent">Informasi Booking</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between border-b border-gray-200 pb-2">
+                                <span class="text-gray-600">Booking ID:</span>
+                                <span class="font-medium" id="bookingId">-</span>
+                            </div>
+                            <div class="flex justify-between border-b border-gray-200 pb-2">
+                                <span class="text-gray-600">Jenis Layanan:</span>
+                                <span class="font-medium" id="serviceType">-</span>
+                            </div>
+                            <div class="flex justify-between border-b border-gray-200 pb-2">
+                                <span class="text-gray-600">Tanggal Acara:</span>
+                                <span class="font-medium" id="eventDate">-</span>
+                            </div>
+                            <div class="flex justify-between border-b border-gray-200 pb-2">
+                                <span class="text-gray-600">Lokasi:</span>
+                                <span class="font-medium" id="location">-</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Total Harga:</span>
+                                <span class="font-bold gold-accent" id="totalPrice">-</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Informasi Customer -->
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <h3 class="text-lg font-semibold mb-4 gold-accent">Informasi Customer</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between border-b border-gray-200 pb-2">
+                                <span class="text-gray-600">Nama:</span>
+                                <span class="font-medium" id="customerName">-</span>
+                            </div>
+                            <div class="flex justify-between border-b border-gray-200 pb-2">
+                                <span class="text-gray-600">Email:</span>
+                                <span class="font-medium" id="customerEmail">-</span>
+                            </div>
+                            <div class="flex justify-between border-b border-gray-200 pb-2">
+                                <span class="text-gray-600">Telepon:</span>
+                                <span class="font-medium" id="customerPhone">-</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Tanggal Booking:</span>
+                                <span class="font-medium" id="bookingDate">-</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Info Box -->
+                <div class="mb-8">
+                    <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4">
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <i data-feather="info" class="h-5 w-5 text-yellow-400"></i>
+                            </div>
+                            <div class="ml-3">
+                                <p class="text-sm text-yellow-700">
+                                    Tim kami akan menghubungi Anda dalam 24 jam untuk konfirmasi detail dan kebutuhan Anda.
+                                    Mohon cek email Anda untuk pesan konfirmasi lebih lanjut.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Actions -->
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="index.html" class="gold-bg text-black font-semibold py-3 px-6 rounded-lg hover:bg-yellow-600 transition text-center">
+                        Kembali ke Home
+                    </a>
+                    <a href="#" class="border border-gray-300 text-gray-700 font-semibold py-3 px-6 rounded-lg hover:bg-gray-50 transition text-center">
+                        Download Invoice (PDF)
+                    </a>
+                    <a href="#" class="border border-gray-300 text-gray-700 font-semibold py-3 px-6 rounded-lg hover:bg-gray-50 transition text-center">
+                        Tambah ke Kalender
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<script>
+function formatDateWIB(utcString) {
+    if (!utcString) return "-";
+    return new Date(utcString + "Z").toLocaleString("id-ID", {
+        year: "numeric",
+        month: "long",
+        day: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false,
+        timeZone: "Asia/Jakarta"
+    }) + " WIB";
+}
+
+document.addEventListener("DOMContentLoaded", async function() {
+    feather.replace();
+
+    const urlParams = new URLSearchParams(window.location.search);
+    const bookingId = urlParams.get("booking");
+
+    if (!bookingId) {
+        alert("Booking tidak ditemukan");
+        window.location.href = "booking_list.html";
+        return;
+    }
+
+    const token = localStorage.getItem("token");
+    if (!token) {
+        alert("Silakan login dulu");
+        window.location.href = "login.html";
+        return;
+    }
+
+    try {
+        const res = await fetch(`http://localhost:5000/api/bookings/${bookingId}`, {
+            headers: { "Authorization": token }
+        });
+
+        const data = await res.json();
+        if (res.ok) {
+            document.getElementById("bookingId").textContent = `#BK${data.id}`;
+            document.getElementById("serviceType").textContent = data.service || "-";
+            document.getElementById("eventDate").textContent = formatDateWIB(data.date);
+            document.getElementById("location").textContent = data.location || "-";
+            document.getElementById("totalPrice").textContent = data.price || "-";
+            document.getElementById("customerName").textContent = data.name || "-";
+            document.getElementById("customerEmail").textContent = data.email || "-";
+            document.getElementById("customerPhone").textContent = data.phone || "-";
+            document.getElementById("bookingDate").textContent = formatDateWIB(data.created_at);
+        } else {
+            alert("Gagal ambil detail booking: " + data.error);
+        }
+    } catch (err) {
+        console.error(err);
+        alert("Error menghubungi server.");
+    }
+});
+</script>
+
+</body>
+</html>

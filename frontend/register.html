@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - CreActive Visual Co.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .gold-accent {
+            color: #D4AF37;
+        }
+        .gold-bg {
+            background-color: #D4AF37;
+        }
+        .gold-border {
+            border-color: #D4AF37;
+        }
+        .register-bg {
+            background-image: url('http://static.photos/black/1200x630/3');
+            background-size: cover;
+            background-position: center;
+        }
+        .register-overlay {
+            background: rgba(0, 0, 0, 0.7);
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <div class="min-h-screen flex items-center justify-center register-bg">
+        <div class="absolute inset-0 register-overlay"></div>
+        <div class="w-full max-w-md p-8 bg-white rounded-lg shadow-lg z-10 mx-4">
+            <div class="text-center mb-8">
+                <a href="index.html" class="text-3xl font-bold">
+                    <span class="gold-accent">CreActive</span> Visual Co.
+                </a>
+                <h1 class="text-2xl font-semibold mt-4">Create Your Account</h1>
+                <p class="text-gray-600">Register to book our photography services</p>
+            </div>
+            
+            <form id="registerForm">
+                <div class="mb-4">
+                    <label for="fullName" class="block text-gray-700 mb-2">Full Name</label>
+                    <div class="relative">
+                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                            <i data-feather="user" class="text-gray-400"></i>
+                        </div>
+                        <input type="text" id="fullName" class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:border-gold-500 focus:outline-none" placeholder="John Doe" required>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <label for="email" class="block text-gray-700 mb-2">Email Address</label>
+                    <div class="relative">
+                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                            <i data-feather="mail" class="text-gray-400"></i>
+                        </div>
+                        <input type="email" id="email" class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:border-gold-500 focus:outline-none" placeholder="your@email.com" required>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <label for="phone" class="block text-gray-700 mb-2">Phone Number</label>
+                    <div class="relative">
+                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                            <i data-feather="phone" class="text-gray-400"></i>
+                        </div>
+                        <input type="tel" id="phone" class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:border-gold-500 focus:outline-none" placeholder="+1 (123) 456-7890" required>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <label for="password" class="block text-gray-700 mb-2">Password</label>
+                    <div class="relative">
+                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                            <i data-feather="lock" class="text-gray-400"></i>
+                        </div>
+                        <input type="password" id="password" class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:border-gold-500 focus:outline-none" placeholder="••••••••" required>
+                    </div>
+                </div>
+                
+                <div class="mb-6">
+                    <label for="confirmPassword" class="block text-gray-700 mb-2">Confirm Password</label>
+                    <div class="relative">
+                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                            <i data-feather="lock" class="text-gray-400"></i>
+                        </div>
+                        <input type="password" id="confirmPassword" class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:border-gold-500 focus:outline-none" placeholder="••••••••" required>
+                    </div>
+                    <div id="passwordError" class="text-red-500 text-sm mt-1 hidden">Passwords do not match</div>
+                </div>
+                
+                <div class="mb-6">
+                    <div class="flex items-center">
+                        <input type="checkbox" id="terms" class="h-4 w-4 text-gold-600 focus:ring-gold-500 border-gray-300 rounded" required>
+                        <label for="terms" class="ml-2 block text-gray-700">
+                            I agree to the <a href="#" class="gold-accent hover:underline">Terms of Service</a> and <a href="#" class="gold-accent hover:underline">Privacy Policy</a>
+                        </label>
+                    </div>
+                </div>
+                
+                <button type="submit" class="w-full gold-bg text-black font-semibold py-3 px-4 rounded-lg hover:bg-yellow-600 transition focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-yellow-500">
+                    Register
+                </button>
+                
+                <div class="mt-6 text-center">
+                    <p class="text-gray-600">Already have an account? <a href="login.html" class="gold-accent font-medium hover:underline">Login here</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+    // Password confirmation validation
+    document.getElementById('confirmPassword').addEventListener('input', function() {
+        const password = document.getElementById('password').value;
+        const confirmPassword = this.value;
+        const errorElement = document.getElementById('passwordError');
+        
+        if (password !== confirmPassword) {
+            errorElement.classList.remove('hidden');
+        } else {
+            errorElement.classList.add('hidden');
+        }
+    });
+
+    // Form submit handler -> kirim data ke backend
+    document.getElementById('registerForm').addEventListener('submit', async function(e) {
+        e.preventDefault();
+        
+        const name = document.getElementById('fullName').value;
+        const email = document.getElementById('email').value;
+        const phone = document.getElementById('phone').value;
+        const password = document.getElementById('password').value;
+        const confirmPassword = document.getElementById('confirmPassword').value;
+
+        if (password !== confirmPassword) {
+            alert('Passwords do not match');
+            return;
+        }
+
+        try {
+            const res = await fetch('http://localhost:5000/api/register', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ name, email, phone, password })
+            });
+
+            const data = await res.json();
+            if (res.ok) {
+                alert('Registrasi berhasil, silakan login!');
+                window.location.href = 'login.html';
+            } else {
+                alert('Registrasi gagal: ' + data.error);
+            }
+        } catch (err) {
+            console.error(err);
+            alert('Terjadi kesalahan saat menghubungi server.');
+        }
+    });
+
+    // Initialize Feather Icons
+    document.addEventListener('DOMContentLoaded', function() {
+        feather.replace();
+    });
+</script>
+
+</body>
+</html>
